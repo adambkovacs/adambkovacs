@@ -1,11 +1,12 @@
 # Adam Kovacs
 
-I'm the co-founder and Chief AI Strategist at [AI Enablement Academy](https://aienablement.academy/about). I help teams redesign real work with AI, from a research brief a recruiter runs every week to an agentic workflow a team needs to evaluate and maintain.
+I'm the co-founder and Chief AI Strategist at [AI Enablement Academy](https://aienablement.academy/about), Forward Deployed Agentic Engineer - Consulting Partner at [Cognitum One](https://www.cognitum.one/), and International Ambassador of the [Agentics Foundation](https://agentics.org/).
 
-When someone tells me an AI workflow saves four hours, I want to know where those hours went. I also want to see the output and what it took to review it.
+I help teams redesign real work with AI and help companies deploy sovereign infrastructure for agentic AI with self-learning ambient spatial intelligence.
 
 ## Work with me
 
+- [Sovereign agentic AI infrastructure](https://www.cognitum.one/consulting). I work with companies to assess where agentic AI fits and deploy it in their own environment, from private inference and agent orchestration to spatial sensing at the edge.
 - [Enterprise AI enablement](https://aienablement.academy/enterprise). I work with teams on AI strategy, workflow design, leadership offsites and AI champions programs.
 - [Hands-on AI training](https://aienablement.academy/programs). Klara Hermesz and I run cohorts across AI augmentation, automation and agentic AI. Participants bring a work problem and build something they can use. For a single workflow or function, start with an [Impact Session](https://aienablement.academy/impact-sessions).
 - [Talent intelligence and recruiting operations](https://talent.foundation/services). I founded The Talent Foundation to help hiring teams with market mapping, sourcing strategy, workforce planning and the systems behind recruiting.
@@ -18,7 +19,9 @@ When someone tells me an AI workflow saves four hours, I want to know where thos
 
 ## Background
 
-At Amazon and AWS, I helped start and scale AWS Talent Intelligence and trained more than 1,300 people in talent acquisition. I'm Executive Director of OPEN Talent Society and a founding community member and international ambassador of the Agentics Foundation. [Academy founder bio](https://aienablement.academy/about) · [Talent Foundation bio](https://talent.foundation/about)
+I spent six years at Amazon and AWS. I helped found AWS Talent Intelligence and ran it globally, delivering more than 300 research projects and supporting workforce planning and decisions about where Amazon should expand. I trained more than 1,300 recruiters and built the onboarding and continuous development program for AWS Talent Acquisition in North America.
+
+I founded The Talent Foundation in 2022 and serve as Executive Director of OPEN Talent Society. I've spent more than 15 years in operations and change management and co-authored the Data Maturity Foundations whitepaper. [Academy founder bio](https://aienablement.academy/about) · [Talent Foundation bio](https://talent.foundation/about)
 
 I write about how AI changes jobs, how teams can measure its impact and what happens when agents can execute faster than people can review the work. [LinkedIn](https://www.linkedin.com/in/adambkovacs/)
 
