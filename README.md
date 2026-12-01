@@ -25,4 +25,10 @@ I founded The Talent Foundation in 2022 and serve as Executive Director of OPEN 
 
 I write about how AI changes jobs, how teams can measure its impact and what happens when agents can execute faster than people can review the work. [LinkedIn](https://www.linkedin.com/in/adambkovacs/)
 
+### Selected writing
+
+- [What happens when you run agents in parallel?](https://www.linkedin.com/feed/update/urn:li:share:7505293658917797888/). More execution capacity changes what you spend your day deciding and reviewing.
+- [How to measure AI impact beyond hours saved](https://www.linkedin.com/feed/update/urn:li:share:7505994968839258112/). A recruiting workflow example tracks human effort, review time, and output quality.
+- [What makes an AI agent useful in recruiting?](https://www.linkedin.com/feed/update/urn:li:share:7293335267074088960/). A look at autonomy and the recruiting tasks an agent could take on.
+
 [Personal site](https://adambkovacs.github.io/) · [Talk about a team project](https://aienablement.academy/contact) · [llms.txt](https://adambkovacs.github.io/llms.txt)
