@@ -33,4 +33,4 @@ I write about how AI changes jobs, how teams can measure its impact and what hap
 - [How to measure AI impact beyond hours saved](https://www.linkedin.com/posts/adambkovacs_your-team-finishes-an-ai-program-and-reports-activity-7505994971150319616-0tzg). A recruiting workflow example tracks human effort, review time, and output quality.
 - [What makes an AI agent useful in recruiting?](https://www.linkedin.com/feed/update/urn:li:share:7293335267074088960/). A look at autonomy and the recruiting tasks an agent could take on.
 
-[Personal site](https://adambkovacs.github.io/) · [Talk about a team project](https://aienablement.academy/contact) · [llms.txt](https://adambkovacs.github.io/llms.txt)
+[Personal site](https://adamkovacs.bio/) · [Talk about a team project](https://aienablement.academy/contact) · [llms.txt](https://adamkovacs.bio/llms.txt)
